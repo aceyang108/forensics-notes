@@ -1,0 +1,6 @@
+title: 數位鑑識自學筆記
+description: 從密碼學走向事後調查：用免費工具練習映像、雜湊驗證與檔案復原
+theme: jekyll-theme-cayman
+lang: zh-TW
+exclude:
+  - README.md
