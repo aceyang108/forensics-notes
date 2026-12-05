@@ -9,3 +9,4 @@
 | # | 主題 |
 |---|---|
 | 01 | [映像、雜湊驗證與手動救回被刪除的 PDF](notes/01-ftk-imager-manual-pdf-recovery.md) |
+| 02 | [不靠原檔找檔尾：讀懂 FAT32 的目錄項](notes/02-fat32-directory-entry.md) |
